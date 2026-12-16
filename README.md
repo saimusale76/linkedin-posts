@@ -1,0 +1,32 @@
+# LinkedIn posts
+
+A public archive of my LinkedIn posts: the exact text, the image or PDF carousel, and the sources behind each one.
+
+One folder per publishing date under [`posts/`](posts/):
+
+```
+posts/YYYY-MM-DD/
+  post.md      # the text as published, plus the live link
+  image.png    # or carousel.pdf
+  sources.md   # papers, datasets, articles and repos the post relies on
+```
+
+A folder is added only after its post is live on LinkedIn, so each commit here is a real post on a real day.
+
+## What I post
+
+- **Project posts** (Wednesday image, weekend carousel): results from my own deep learning and ML projects.
+- **AI news posts** (other days): one trending AI story, linked to the original reputable sources, with my short take.
+
+## How these are written
+
+Posts are drafted with AI assistance (Claude) and reviewed, edited and approved by me before anything is published. Numbers in project posts come from my own experiments. News posts always link the original sources so you can check them.
+
+Profile: [LinkedIn](https://www.linkedin.com/in/saidatta-musale-5a96bb1b7/) · [GitHub](https://github.com/saimusale76)
+
+## Index
+
+| Date | Type | Topic |
+|---|---|---|
+| 2026-12-11 | Project · image | [CNN vs ViT under distribution shift](posts/2026-12-11/) |
+| 2026-12-16 | Project · image | [Temperature scaling: the one-number calibration fix](posts/2026-12-16/) |
