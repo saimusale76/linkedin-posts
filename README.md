@@ -31,3 +31,4 @@ Profile: [LinkedIn](https://www.linkedin.com/in/saidatta-musale-5a96bb1b7/) · [
 | 2026-12-11 | Project · image | [CNN vs ViT under distribution shift](posts/2026-12-11/) |
 | 2026-12-16 | Project · image | [Temperature scaling: the one-number calibration fix](posts/2026-12-16/) |
 | 2026-12-17 | AI news · text | [Gemini Decision 2 and "calibrated" probabilities](posts/2026-12-17/) |
+| 2026-12-18 | AI news · text | [Gemini Titanium, a gated cybersecurity model](posts/2026-12-18/) |
