@@ -33,3 +33,4 @@ Profile: [LinkedIn](https://www.linkedin.com/in/saidatta-musale-5a96bb1b7/) · [
 | 2026-12-17 | AI news · text | [Gemini Decision 2 and "calibrated" probabilities](posts/2026-12-17/) |
 | 2026-12-18 | AI news · text | [Gemini Titanium, a gated cybersecurity model](posts/2026-12-18/) |
 | 2026-12-19 | Project · carousel | [CNN vs ViT under distribution shift: the full story](posts/2026-12-19/) |
+| 2026-12-20 | AI news · text | [Mistral 5 Nano and Flash: open weights with a licence catch](posts/2026-12-20/) |
