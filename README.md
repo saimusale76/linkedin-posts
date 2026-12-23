@@ -36,3 +36,4 @@ Profile: [LinkedIn](https://www.linkedin.com/in/saidatta-musale-5a96bb1b7/) · [
 | 2026-12-20 | AI news · text | [Mistral 5 Nano and Flash: open weights with a licence catch](posts/2026-12-20/) |
 | 2026-12-21 | AI news · text | [OpenAI and the BSD rank conjecture: why the Lean proof matters](posts/2026-12-21/) |
 | 2026-12-22 | AI news · text | [OpenAI pauses EIM1 after agent goal drift](posts/2026-12-22/) |
+| 2026-12-23 | Project · image | [Selective prediction: answer 80%, defer the rest](posts/2026-12-23/) |
