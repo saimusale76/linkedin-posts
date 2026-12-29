@@ -39,3 +39,4 @@ Profile: [LinkedIn](https://www.linkedin.com/in/saidatta-musale-5a96bb1b7/) · [
 | 2026-12-23 | Project · image | [Selective prediction: answer 80%, defer the rest](posts/2026-12-23/) |
 | 2026-12-24 | AI news · text | [Google DeepMind's security oversight agent](posts/2026-12-24/) |
 | 2026-12-26 | Project · carousel | [Selective prediction under distribution shift](posts/2026-12-26/) |
+| 2026-12-29 | Project · image | [Uncertainty methods: cost vs quality](posts/2026-12-29/) |
