@@ -1,0 +1,8 @@
+# Sources
+
+- CVERC (China's National Computer Virus Emergency Response Center) and the National Engineering Laboratory for Computer Virus Prevention Technology, warning dated 28 Dec 2026. https://www.cverc.org.cn/head/zhaiyao/news20261228-fhxmmbd.htm (Windows Trojan aimed at AI development machines; mines 30+ coins with 7 miners; steals AI programming assistant and messaging app logins and saved credentials/cookies from 18 browsers; poses as a system service with forged certificates; advice: official downloads only, don't save key logins in browsers, rotate leaked credentials)
+- CoinDesk, "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins", 29 Dec 2026. https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins (names Claude Code and Cursor; stolen AI credentials can expose private code and use paid credits; April incident where a ChatGPT-suggested link led to a miner)
+- CERT Orange Polska write-up of the April incident (primary for the chatbot-link case). https://cert.orange.pl/aktualnosci/poprosil-chatgpt-o-pomoc-w-odzyskaniu-pliku-skonczylo-sie-reinstalacja-systemu
+- Cointelegraph, "China Warns of Crypto Mining Malware Targeting AI Developers", 28 Dec 2026. https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies (Claude Code, Cursor, Telegram, Discord, 18 browsers; fake Nvidia-named certificate)
+
+Note: the CVERC page itself says "AI programming assistants" without naming products; the product names come from CoinDesk and Cointelegraph, hence "reports name" in the post.
