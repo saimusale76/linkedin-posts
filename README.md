@@ -42,3 +42,4 @@ Profile: [LinkedIn](https://www.linkedin.com/in/saidatta-musale-5a96bb1b7/) · [
 | 2026-12-29 | Project · image | [Uncertainty methods: cost vs quality](posts/2026-12-29/) |
 | 2026-12-30 | AI news · text | [Codex Cloud previews iPhone apps](posts/2026-12-30/) |
 | 2026-12-31 | AI news · text | [Malware that steals AI coding tool logins](posts/2026-12-31/) |
+| 2027-01-01 | AI news · text | [Qwen-Image-3.5 and consistent image edits](posts/2027-01-01/) |
